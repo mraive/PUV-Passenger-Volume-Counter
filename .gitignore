@@ -1,0 +1,14 @@
+# Vosk model (too large for GitHub)
+model/
+
+# YOLOv8 weights (downloaded automatically)
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+*.log
