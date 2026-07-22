@@ -46,7 +46,7 @@ Place it in the project folder as `/puv_system/model/`
 - Emmanuel A. Berenguer
 - Cristian Dave R. Juan
 - Bela S. Magno
-- Marden Raive E. Mendoza
+- Marden Raive E. Mendoza (Programmer)
 - Rechel V. Royales
 - Krizzia Ann Dl. Sarmiento
 
